@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426">
+  <title>R.GMO | Roblox Global Maya Organization</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="brand" href="#home">
+    <img src="logo.png" alt="R.GMO Logo">
+    <span>R.GMO<small>GLOBAL MAYA ORGANIZATION</small></span>
+  </a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#mission">Mission</a>
+    <a href="#departments">Departments</a>
+    <a href="#positions">Positions</a>
+    <a href="#hosting">Hosting</a>
+    <a href="#founder">Founder</a>
+    <a href="#join">Join Us</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-decoration">✦</div>
+  <div class="hero-content">
+    <div class="seal"><img src="logo.png" alt="R.GMO emblem"></div>
+    <p class="eyebrow">THE OFFICIAL ORGANIZATION</p>
+    <h1>ROBLOX GLOBAL<br><span>MAYA ORGANIZATION</span></h1>
+    <p class="motto">PEACE. STABILITY. ACCOUNTABILITY.</p>
+    <p class="hero-description">
+      Building a safer, fairer, and better Roblox world.
+      An independent organization working across Roblox games
+      to encourage responsible communities, fair judgment,
+      peaceful cooperation and accountability.
+    </p>
+    <div class="hero-buttons">
+      <a class="button primary" href="#about">Discover R.GMO</a>
+      <a class="button secondary" href="https://discord.gg/bGqjC7jUa" target="_blank">Join Our Discord</a>
+    </div>
+    <div class="hero-line"></div>
+    <p class="small-note">INDEPENDENT ROBLOX ORGANIZATION · ESTABLISHED BY SUPERMANJON_1</p>
+  </div>
+</section>
+
+<div class="announcement">
+  <span>✦</span> PEACE • STABILITY • ACCOUNTABILITY <span>✦</span>
+</div>
+
+<section class="section" id="about">
+  <div class="section-heading">
+    <p class="eyebrow">WHO WE ARE</p>
+    <h2>About <span>R.GMO</span></h2>
+    <div class="ornament">━━━━ ✦ ━━━━</div>
+  </div>
+  <div class="about-grid">
+    <div class="about-main panel">
+      <h3>More Than Just an Organization</h3>
+      <p>
+        Roblox Global Maya Organization (R.GMO) is an independent
+        Roblox community organization founded by Supermanjon_1,
+        also known as Supermanjon_alive.
+      </p>
+      <p>
+        R.GMO is not limited to SCP roleplay. Our aim is to be
+        present across Roblox games and communities, encouraging
+        better standards, responsible conduct, fair treatment
+        and peaceful environments.
+      </p>
+      <p>
+        We bring people together through inspections, community
+        engagement, investigations, events, partnerships and
+        organizational support.
+      </p>
+    </div>
+    <div class="about-side panel">
+      <div class="stat">
+        <strong>R.GMO</strong>
+        <span>Our Organization</span>
+      </div>
+      <div class="stat">
+        <strong>GLOBAL</strong>
+        <span>Across Roblox Games</span>
+      </div>
+      <div class="stat">
+        <strong>3 VALUES</strong>
+        <span>Peace · Stability · Accountability</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section dark-section" id="mission">
+  <div class="section-heading">
+    <p class="eyebrow">OUR PURPOSE</p>
+    <h2>Mission & <span>Values</span></h2>
+    <div class="ornament">━━━━ ✦ ━━━━</div>
+    <p class="section-intro">
+      Our purpose is to encourage better communities throughout
+      Roblox through responsibility, fairness and cooperation.
+    </p>
+  </div>
+  <div class="cards three">
+    <article class="card">
+      <div class="card-icon">✧</div>
+      <h3>Peace</h3>
+      <p>Encouraging respectful communication, cooperation and peaceful solutions to community conflicts.</p>
+    </article>
+    <article class="card">
+      <div class="card-icon">⚖</div>
+      <h3>Stability</h3>
+      <p>Supporting organized communities with clear standards, responsible management and consistent procedures.</p>
+    </article>
+    <article class="card">
+      <div class="card-icon">◇</div>
+      <h3>Accountability</h3>
+      <p>Promoting responsible decisions, honest reporting and fair treatment of members and communities.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="activities">
+  <div class="section-heading">
+    <p class="eyebrow">OUR WORK</p>
+    <h2>What We <span>Do</span></h2>
+    <div class="ornament">━━━━ ✦ ━━━━</div>
+  </div>
+  <div class="cards three">
+    <article class="card">
+      <h3>Game Inspection</h3>
+      <p>Reviewing Roblox game environments and community standards to identify concerns and encourage improvements.</p>
+    </article>
+    <article class="card">
+      <h3>Server Inspection</h3>
+      <p>Reviewing server organization, management practices and community conduct where authorized.</p>
+    </article>
+    <article class="card">
+      <h3>Other Inspections</h3>
+      <p>Considering relevant reports and concerns that fall within R.GMO's organizational responsibilities.</p>
+    </article>
+    <article class="card">
+      <h3>Investigations</h3>
+      <p>Reviewing submitted reports and available evidence carefully and responsibly.</p>
+    </article>
+    <article class="card">
+      <h3>Community Engagement</h3>
+      <p>Encouraging positive participation, roleplay activities and respectful community interaction.</p>
+    </article>
+    <article class="card">
+      <h3>Partnerships & Events</h3>
+      <p>Building connections and supporting organized activities between communities.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section dark-section" id="departments">
+  <div class="section-heading">
+    <p class="eyebrow">OUR ORGANIZATION</p>
+    <h2>Departments & <span>Teams</span></h2>
+    <div class="ornament">━━━━ ✦ ━━━━</div>
+    <p class="section-intro">Each team has a specific purpose and contributes to the organization's work.</p>
+  </div>
+  <div class="cards two">
+    <article class="card">
+      <span class="number">01</span>
+      <h3>R.GMO Inspecting Department</h3>
+      <p>Responsible for organizational inspection activities, including game inspections, server inspections and other relevant reviews.</p>
+    </article>
+    <article class="card">
+      <span class="number">02</span>
+      <h3>Department of Investigation & Intelligence</h3>
+      <p>Works under the Inspecting Department. Reviews reports, gathers relevant information and examines concerns responsibly.</p>
+    </article>
+    <article class="card">
+      <span class="number">03</span>
+      <h3>Event Committee</h3>
+      <p>Plans and coordinates events, activities and organized community programmes.</p>
+    </article>
+    <article class="card">
+      <span class="number">04</span>
+      <h3>Roleplay Engagement Team</h3>
+      <p>Encourages positive roleplay participation, activities and interaction within participating games.</p>
+    </article>
+    <article class="card">
+      <span class="number">05</span>
+      <h3>Department of Hosting</h3>
+      <p>Coordinates R.GMO hosting activities and supervises participating game-specific hosting branches.</p>
+    </article>
+    <article class="card">
+      <span class="number">06</span>
+      <h3>Public Relations</h3>
+      <p>Handles public communication, announcements, outreach and the organization's public image.</p>
+    </article>
+    <article class="card">
+      <span class="number">07</span>
+      <h3>Internal Affairs</h3>
+      <p>Focuses on internal conduct, staff concerns, organizational procedures and accountability.</p>
+    </article>
+    <article class="card">
+      <span class="number">08</span>
+      <h3>Partnering Team</h3>
+      <p>Communicates with other organizations and coordinates partnership relationships.</p>
+    </article>
+    <article class="card">
+      <span class="number">09</span>
+      <h3>Community Staffs</h3>
+      <p>Supports members, helps maintain community standards and assists with day-to-day community matters.</p>
+    </article>
+    <article class="card">
+      <span class="number">10</span>
+      <h3>Judiciary & Peace Support</h3>
+      <p>Supports fair reviews, peaceful cooperation and responsible handling of disputes as organizational functions.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="positions">
+  <div class="section-heading">
+    <p class="eyebrow">ROLES & RESPONSIBILITIES</p>
+    <h2>What Our <span>Positions Do</span></h2>
+    <div class="ornament">━━━━ ✦ ━━━━</div>
+    <p class="section-intro">These are role descriptions for the teams. Actual appointments and openings are announced officially.</p>
+  </div>
+  <div class="cards two">
+    <article class="card">
+      <h3>Game Inspector</h3>
+      <p>Reviews game environments, observes relevant standards and prepares factual inspection reports.</p>
+    </article>
+    <article class="card">
+      <h3>Server Inspector</h3>
+      <p>Reviews server organization and community management where permission and access are granted.</p>
+    </article>
+    <article class="card">
+      <h3>Investigation Officer</h3>
+      <p>Examines submitted concerns, organizes evidence and prepares objective findings.</p>
+    </article>
+    <article class="card">
+      <h3>Event Coordinator</h3>
+      <p>Helps plan events, organize schedules and coordinate participants.</p>
+    </article>
+    <article class="card">
+      <h3>Roleplay Engagement Officer</h3>
+      <p>Encourages activities and positive engagement in participating roleplay communities.</p>
+    </article>
+    <article class="card">
+      <h3>Hosting Branch Manager</h3>
+      <p>Coordinates a participating game's R.GMO hosting branch under the central Hosting Department.</p>
+    </article>
+    <article class="card">
+      <h3>Public Relations Officer</h3>
+      <p>Assists with announcements, communication and external organizational relationships.</p>
+    </article>
+    <article class="card">
+      <h3>Internal Affairs Officer</h3>
+      <p>Assists with internal reports, staff conduct concerns and organizational procedures.</p>
+    </article>
+    <article class="card">
+      <h3>Partnership Representative</h3>
+      <p>Communicates with other groups and helps coordinate partnership matters.</p>
+    </article>
+    <article class="card">
+      <h3>Community Support Staff</h3>
+      <p>Helps members, answers questions and supports a respectful community environment.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section dark-section" id="hosting">
+  <div class="section-heading">
+    <p class="eyebrow">BRANCH OPERATIONS</p>
+    <h2>The Hosting <span>System</span></h2>
+    <div class="ornament">━━━━ ✦ ━━━━</div>
+  </div>
+  <div class="panel hosting-panel">
+    <h3>Central R.GMO Department of Hosting</h3>
+    <p>The central department coordinates and supervises R.GMO hosting branches in participating Roblox games.</p>
+    <div class="branch-flow">
+      <div class="branch central">CENTRAL HOSTING DEPARTMENT</div>
+      <div class="branch-arrow">↓</div>
+      <div class="branch-list">
+        <div class="branch">GAME A HOSTING BRANCH</div>
+        <div class="branch">GAME B HOSTING BRANCH</div>
+        <div class="branch">GAME C HOSTING BRANCH</div>
+      </div>
+    </div>
+    <p class="muted-text">Game A, B and C are examples, not confirmed branch names. Each branch operates under the central department's guidance.</p>
+  </div>
+</section>
+
+<section class="section" id="standards">
+  <div class="section-heading">
+    <p class="eyebrow">OUR EXPECTATIONS</p>
+    <h2>Standards & <span>Accountability</span></h2>
+    <div class="ornament">━━━━ ✦ ━━━━</div>
+  </div>
+  <div class="panel">
+    <ul class="standards">
+      <li>Members should act respectfully and responsibly.</li>
+      <li>Reports should be factual and supported by relevant information.</li>
+      <li>Inspections must be conducted with appropriate permission and access.</li>
+      <li>Private information should be handled carefully.</li>
+      <li>Members must not impersonate Roblox employees or official Roblox authorities.</li>
+      <li>R.GMO does not replace Roblox's official moderation, reporting or enforcement systems.</li>
+      <li>Organizational decisions should follow fairness, accountability and peaceful conduct.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section dark-section" id="founder">
+  <div class="section-heading">
+    <p class="eyebrow">FOUNDING IDENTITY</p>
+    <h2>Our <span>Founder</span></h2>
+    <div class="ornament">━━━━ ✦ ━━━━</div>
+  </div>
+  <div class="founder-card panel">
+    <div class="founder-seal"><img src="logo.png" alt="R.GMO emblem"></div>
+    <p class="eyebrow">HEAD | MAIN | REAL FOUNDER</p>
+    <h3>Supermanjon_1</h3>
+    <p class="alias">Also known as Supermanjon_alive</p>
+    <p>Founder of Roblox Global Maya Organization, established with the vision of encouraging peace, stability and accountability across Roblox communities.</p>
+  </div>
+</section>
+
+<section class="section join-section" id="join">
+  <div class="section-heading">
+    <p class="eyebrow">BECOME PART OF THE COMMUNITY</p>
+    <h2>Join <span>R.GMO</span></h2>
+    <div class="ornament">━━━━ ✦ ━━━━</div>
+    <p class="section-intro">
+      Interested in supporting a safer, fairer and more organized
+      Roblox community? Connect with R.GMO through our official Discord.
+    </p>
+    <a class="button primary" href="https://discord.gg/bGqjC7jUa" target="_blank">JOIN OFFICIAL DISCORD</a>
+    <p class="muted-text">Current positions and recruitment availability are announced through official channels.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="logo.png" alt="R.GMO Logo">
+  <h3>ROBLOX GLOBAL MAYA ORGANIZATION</h3>
+  <p class="footer-motto">PEACE. STABILITY. ACCOUNTABILITY.</p>
+  <div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#departments">Departments</a>
+    <a href="https://discord.gg/bGqjC7jUa" target="_blank">Discord</a>
+  </div>
+  <p class="copyright">© 2026 R.GMO — ALL RIGHTS RESERVED.</p>
+  <p class="disclaimer">R.GMO is an independent Roblox community organization and is not affiliated with or endorsed by Roblox Corporation.</p>
+</footer>
+
+</body>
+</html>
