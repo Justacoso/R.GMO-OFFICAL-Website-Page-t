@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#06111f">
+<title>R.GMO | Roblox Global Maya Organization</title>
+<style>
+:root{--bg:#06111f;--bg2:#091a2b;--panel:#0b1d30;--panel2:#0d2238;--gold:#e7b957;--gold2:#f5d58b;--white:#f2f5fa;--muted:#9eacbd;--line:#243b52;--green:#2fb879}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}button{font:inherit}
+header{height:76px;position:sticky;top:0;z-index:20;background:rgba(4,14,25,.96);border-bottom:1px solid #1b3045;display:flex;align-items:center;justify-content:space-between;padding:0 max(5%,calc((100% - 1180px)/2));backdrop-filter:blur(14px)}
+.brand{display:flex;align-items:center;gap:12px;font-size:22px;font-weight:900;letter-spacing:.8px}.brand img{width:43px;height:43px;border-radius:50%;object-fit:cover;border:1px solid var(--gold)}
+nav{display:flex;align-items:center;gap:22px}nav a{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:#d7deea;transition:.2s}nav a:hover{color:var(--gold)}
+.menu{display:none;background:none;border:0;color:var(--gold);font-size:28px}
+.wrap{max-width:1120px;margin:auto;padding-left:28px;padding-right:28px}
+.hero{min-height:650px;display:grid;place-items:center;text-align:center;padding:78px 20px 88px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 20%,#17304a 0,#0a1b2d 38%,#06111f 76%)}
+.hero:before,.hero:after{content:"";position:absolute;width:330px;height:330px;border:1px solid rgba(231,185,87,.12);transform:rotate(45deg);pointer-events:none}
+.hero:before{left:-220px;top:140px}.hero:after{right:-220px;bottom:10px}
+.kicker{color:var(--gold);font-size:11px;letter-spacing:4px;font-weight:800;text-transform:uppercase}
+.seal{width:130px;height:130px;object-fit:cover;border-radius:50%;border:2px solid var(--gold);box-shadow:0 0 0 8px rgba(231,185,87,.07),0 14px 45px #0008;margin:0 auto 24px}
+.hero h1{font-size:clamp(34px,6vw,68px);line-height:1.05;letter-spacing:1px;margin:15px 0 17px;font-weight:900}
+.hero h1 span{color:var(--gold)}
+.motto{font-size:clamp(15px,2vw,21px);font-weight:800;letter-spacing:3px;margin:20px 0 12px}
+.sub{color:var(--muted);max-width:770px;margin:0 auto 28px;font-size:16px}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:linear-gradient(110deg,var(--gold2),#dba53d);color:#111b28;font-weight:800;padding:15px 23px;border-radius:6px;min-height:52px;box-shadow:0 8px 24px #0003;transition:transform .2s,filter .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn.secondary{background:transparent;border:1px solid #9b793e;color:var(--gold2);box-shadow:none}
+.strip{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:35px;color:var(--gold2);font-size:10px;letter-spacing:2px;font-weight:800}
+section{padding:74px 0;border-top:1px solid rgba(231,185,87,.22)}
+.section-no{font-size:11px;letter-spacing:3px;color:var(--gold);font-weight:900;text-transform:uppercase;margin-bottom:8px}
+h2{font-size:clamp(28px,4vw,43px);line-height:1.12;margin:0 0 18px;letter-spacing:.4px;text-transform:uppercase}
+h2 .gold{color:var(--gold)}
+.lead{color:var(--muted);font-size:16px;max-width:850px;margin:0 0 26px}
+.split{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+.feature{background:linear-gradient(145deg,#0d2238,#081725);border:1px solid #243b52;padding:28px;border-radius:4px;position:relative}
+.feature:before{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:var(--gold)}
+.feature strong{color:var(--gold2)}
+.values,.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.card{background:linear-gradient(145deg,#0b2034,#081726);border:1px solid #213950;border-radius:5px;padding:22px;min-height:150px;position:relative;overflow:hidden;transition:.2s}
+.card:hover{border-color:#9b793e;transform:translateY(-3px)}
+.card .num{color:var(--gold);font-size:11px;letter-spacing:2px;font-weight:900}
+.card .symbol{color:var(--gold);font-size:22px;float:right}
+.card h3{font-size:16px;line-height:1.3;margin:18px 0 8px;text-transform:uppercase}
+.card p{font-size:13px;color:var(--muted);margin:0}
+.inspection{background:#0a1c2e;border:1px solid #2a4057;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.inspection ul{padding-left:19px;color:var(--muted);font-size:14px}.inspection li{padding:5px 0}
+.quote{font-size:23px;line-height:1.35;font-weight:900;letter-spacing:1px}.quote span{color:var(--gold)}
+.standard-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.standard{padding:17px;border-left:2px solid var(--gold);background:#0a1b2d;color:#c3ccda;font-size:14px}
+.standard b{color:var(--gold);margin-right:10px}
+.host-diagram{display:grid;gap:14px;max-width:850px;margin:26px auto 0;text-align:center}
+.host-main{background:linear-gradient(110deg,#c99436,#f0d18a);color:#101a27;padding:22px;border-radius:5px;font-weight:900;letter-spacing:1.5px}
+.host-main small{display:block;font-size:11px;letter-spacing:2px;font-weight:700}
+.down{color:var(--gold);font-size:26px;line-height:1}
+.branch-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.branch{padding:20px 10px;border:1px solid #354b60;background:#0b2034;border-radius:4px}
+.branch b{display:block;color:var(--gold2);font-size:13px}.branch small{color:var(--muted);font-size:11px}
+.founder{display:flex;gap:20px;align-items:center;background:linear-gradient(120deg,#10263c,#091827);border:1px solid #31475c;padding:25px;max-width:700px}
+.crown{font-size:40px;color:var(--gold)}.founder h3{margin:0;color:var(--gold2);letter-spacing:1px}.founder p{margin:4px 0;color:var(--muted);font-size:13px}
+.blacklist{border:1px solid #245b45;background:#0a211d;padding:24px;border-radius:4px}
+.blacklist h3{color:#7ee0ad;margin:0 0 8px;font-size:15px;letter-spacing:1px}
+.blacklist p{color:#a9c7b9;font-size:13px;margin:0}
+.table{margin-top:18px;border:1px solid #253d52;display:grid;grid-template-columns:1.1fr 1.4fr .7fr .7fr;font-size:11px;letter-spacing:1px;text-transform:uppercase}
+.table div{padding:13px;border-right:1px solid #253d52;border-bottom:1px solid #253d52;color:var(--gold2)}.table .empty{grid-column:1/-1;text-align:center;color:var(--muted);letter-spacing:0;text-transform:none}
+.recruit{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.role{padding:15px 17px;border:1px solid #263d53;background:#0a1c2e;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.role span{font-size:13px;font-weight:800}.role small{color:var(--gold);font-size:10px;letter-spacing:1px}
+.signature{display:flex;align-items:center;gap:18px;border-top:1px solid #8e713d;border-bottom:1px solid #8e713d;padding:24px 0;margin-top:25px}
+.signature img{width:65px;height:65px;border-radius:50%;border:1px solid var(--gold)}
+.signature b{display:block;color:var(--gold2);letter-spacing:1.5px}.signature small{color:var(--muted)}
+footer{padding:35px 20px;text-align:center;background:#030b14;border-top:1px solid #24384c;color:#8292a5;font-size:11px}
+footer strong{color:var(--gold);letter-spacing:2px}
+@media(max-width:800px){nav{display:none;position:absolute;top:75px;left:0;right:0;background:#06111f;padding:18px 25px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.split{grid-template-columns:1fr}.values,.cards{grid-template-columns:repeat(2,1fr)}.branch-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.wrap{padding-left:20px;padding-right:20px}.hero{min-height:610px}.seal{width:112px;height:112px}.values,.cards,.standard-list,.inspection,.recruit{grid-template-columns:1fr}.table{font-size:9px}.table div{padding:9px 5px}.founder{align-items:flex-start}.motto{letter-spacing:1.5px}.strip{gap:12px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#home"><img src="https://globalmayaorganizationofficial.vercel.app/assets/logo.webp" alt="Official R.GMO emblem"><span>R.GMO</span></a>
+<button class="menu" aria-label="Open menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav>
+<a href="#home">Home</a><a href="#mission">Mission</a><a href="#inspection">Game Inspection</a><a href="#departments">Departments</a><a href="#staff">Staff</a><a href="#blacklist">Blacklist</a><a href="#join">Join Us</a><a href="https://discord.gg/bGqjC7jUa">Join Discord ↗</a>
+</nav>
+</header>
+<main id="home">
+<div class="hero">
+<img class="seal" src="https://globalmayaorganizationofficial.vercel.app/assets/logo.webp" alt="Official R.GMO seal">
+<div class="kicker">Official Organization</div>
+<h1>ROBLOX GLOBAL MAYA<br><span>ORGANIZATION</span></h1>
+<div class="motto">PEACE. STABILITY. ACCOUNTABILITY.</div>
+<p class="sub">“Building a safer, fairer, and better Roblox world.”<br>R.GMO works toward safer game environments, fair judgment, responsible inspections, and peaceful communities across Roblox—not just one roleplay game. <b>We are out of SCP RP. We are at every Roblox game.</b></p>
+<div class="actions"><a class="btn" href="https://discord.gg/bGqjC7jUa">Join R.GMO ↗</a><a class="btn secondary" href="#mission">Discover Our Mission ↓</a></div>
+<div class="strip"><span>SAFETY</span><span>FAIRNESS</span><span>GOOD GOVERNANCE</span></div>
+</div>
+
+<section id="mission"><div class="wrap">
+<div class="section-no">01 / Our Purpose</div><h2>GOOD NATIONS. <span class="gold">GOOD JUDICIARY.</span></h2>
+<div class="split"><p class="lead">R.GMO believes strong communities are built through fair decisions, responsible leadership, peaceful cooperation, and clear accountability. We operate independently from SCP RP and are present across every Roblox game.</p>
+<div class="feature"><div class="quote">“A safer game is a <span>better game.</span>”</div><p class="lead" style="margin:12px 0 0;font-size:13px">Our commitment is to support safety, fairness, and quality in Roblox experiences.</p></div></div>
+<div class="values">
+<div class="card"><span class="symbol">☮</span><div class="num">01 / VALUE</div><h3>Peace</h3><p>We aim to resolve conflict calmly, encourage cooperation, and keep community spaces welcoming.</p></div>
+<div class="card"><span class="symbol">⬡</span><div class="num">02 / VALUE</div><h3>Stability</h3><p>We support consistent standards, dependable leadership, and well-organized game environments.</p></div>
+<div class="card"><span class="symbol">⚖</span><div class="num">03 / VALUE</div><h3>Accountability</h3><p>Decisions should be explainable, rules should be clear, and concerns should be reviewed fairly.</p></div>
+<div class="card"><span class="symbol">✦</span><div class="num">04 / VALUE</div><h3>Good Judiciary</h3><p>Fair hearings and impartial judgment help build trust and resolve disputes respectfully.</p></div>
+</div></div></section>
+
+<section id="inspection"><div class="wrap">
+<div class="section-no">02 / Safer Game Environments</div><h2>GAME INSPECTION <span class="gold">GOES BEYOND SCP RP.</span></h2>
+<div class="inspection"><div><p class="lead">R.GMO conducts game inspections to help keep player experiences safe, fair, and well-managed. Our inspections are not limited to SCP roleplay—we can review other Roblox games and roleplay communities too.</p><div class="kicker">R.GMO / Inspection Standard</div><div class="quote" style="margin-top:12px">A safer game is a <span>better game.</span></div></div>
+<ul><li>Review game rules, systems, and roleplay procedures.</li><li>Identify safety or moderation concerns and report them responsibly.</li><li>Encourage fair treatment and consistent standards for players.</li><li>Provide constructive feedback to help improve the game environment.</li></ul></div>
+<p class="lead" style="font-size:12px;margin-top:15px">Inspections are intended to support safety and quality. They do not replace Roblox's own rules, reporting tools, or moderation systems.</p>
+</div></section>
+
+<section id="departments"><div class="wrap">
+<div class="section-no">03 / Our Teams</div><h2>GOOD WORK. <span class="gold">SHARED PURPOSE.</span></h2>
+<p class="lead">Different departments working toward one goal: a more organized, safe, and fair Roblox community across every game.</p>
+<div class="cards">
+<div class="card"><span class="symbol">⌕</span><div class="num">01</div><h3>R.GMO Inspecting Department</h3><p>Coordinates game and server inspections, reviews standards, and supports responsible inspection practices.</p></div>
+<div class="card"><span class="symbol">🔎</span><div class="num">02</div><h3>Department of Investigation &amp; Intelligence</h3><p>Operates under the Inspecting Department. Reviews submitted concerns and prepares inspection-related reports responsibly.</p></div>
+<div class="card"><span class="symbol">⚖</span><div class="num">03</div><h3>Judiciary</h3><p>Supports impartial hearings, fair decisions, and respectful dispute resolution.</p></div>
+<div class="card"><span class="symbol">☮</span><div class="num">04</div><h3>Peace &amp; Stability</h3><p>Encourages cooperation and helps prevent unnecessary conflict in roleplay communities.</p></div>
+<div class="card"><span class="symbol">▦</span><div class="num">05</div><h3>Event Committee</h3><p>Plans community events, ceremonies, activities, and special programs.</p></div>
+<div class="card"><span class="symbol">🎭</span><div class="num">06</div><h3>Roleplay Engagement Team</h3><p>Encourages roleplay participation, player interaction, and engaging community activities.</p></div>
+<div class="card"><span class="symbol">◉</span><div class="num">07</div><h3>Public Relations</h3><p>Manages public communication, official announcements, and the organization's public image.</p></div>
+<div class="card"><span class="symbol">▤</span><div class="num">08</div><h3>Internal Affairs</h3><p>Handles internal organizational matters, staff conduct concerns, and administrative reviews.</p></div>
+<div class="card"><span class="symbol">🤝</span><div class="num">09</div><h3>Partnering Team</h3><p>Builds partnerships and maintains relationships with Roblox organizations and communities.</p></div>
+<div class="card"><span class="symbol">👥</span><div class="num">10</div><h3>Community Staffs</h3><p>Supports members, assists players, and helps maintain a welcoming community.</p></div>
+<div class="card"><span class="symbol">🛡</span><div class="num">11</div><h3>Moderation</h3><p>Promotes respectful conduct and helps maintain well-managed community spaces.</p></div>
+<div class="card"><span class="symbol">⌘</span><div class="num">12</div><h3>Hosting Department</h3><p>Controls and supervises R.GMO Hosting Branches in participating games.</p></div>
+</div></div></section>
+
+<section id="hosting"><div class="wrap">
+<div class="section-no">04 / Hosting Administration</div><h2>ONE CENTRAL DEPARTMENT.<br><span class="gold">GAME-SPECIFIC BRANCHES.</span></h2>
+<p class="lead">Each participating game can have its own R.GMO Hosting Branch. Every branch is controlled and supervised by the central R.GMO Department of Hosting.</p>
+<div class="host-diagram"><div class="host-main">R.GMO DEPARTMENT OF HOSTING<small>CENTRAL ADMINISTRATION &amp; SUPERVISION</small></div><div class="down">↓</div><div class="branch-grid">
+<div class="branch"><b>Game A</b><small>R.GMO Hosting Branch</small></div><div class="branch"><b>Game B</b><small>R.GMO Hosting Branch</small></div><div class="branch"><b>Game C</b><small>R.GMO Hosting Branch</small></div><div class="branch"><b>Other Games</b><small>R.GMO Hosting Branch</small></div>
+</div></div><p class="lead" style="font-size:11px;margin:15px auto 0;text-align:center">Illustrative structure: branch names can be replaced with the actual Roblox game names.</p>
+</div></section>
+
+<section id="standard"><div class="wrap">
+<div class="section-no">05 / The R.GMO Standard</div><h2>BE LIKE <span class="gold">R.GMO.</span></h2><p class="lead">Lead by example. Choose peace, act fairly, and take responsibility.</p>
+<div class="standard-list"><div class="standard"><b>01</b>Protect player safety and treat people with respect.</div><div class="standard"><b>02</b>Seek peace and stability before escalating conflict.</div><div class="standard"><b>03</b>Support good nations, fair systems, and impartial judgment.</div><div class="standard"><b>04</b>Be accountable for decisions and open to constructive feedback.</div></div>
+<p class="kicker" style="margin-top:28px">GOOD JOB — KEEP BUILDING A BETTER COMMUNITY.</p>
+</div></section>
+
+<section id="staff"><div class="wrap">
+<div class="section-no">06 / Our Organization</div><h2>STAFF <span class="gold">DIRECTORY.</span></h2>
+<p class="lead">Meet the people serving R.GMO. This directory currently displays the confirmed founder identification. Additional staff profiles can be added when their usernames and roles are confirmed.</p>
+<div class="founder"><div class="crown">♛</div><div><div class="kicker">Founder · Official Signature</div><h3>SUPERMANJON_1</h3><p>Also known as SUPERMANJON_ALIVE</p><p><strong>Head | Main | Real Founder</strong></p></div></div>
+</div></section>
+
+<section id="blacklist"><div class="wrap">
+<div class="section-no">07 / Enforcement</div><h2>BLACKLISTED <span class="gold">INDIVIDUALS.</span></h2>
+<p class="lead">R.GMO maintains a blacklist for individuals who violate our standards or pose a threat to community safety.</p>
+<div class="blacklist"><h3>☑ &nbsp; NO ONE IS BLACKLISTED YET</h3><p>The R.GMO blacklist is currently empty. We believe in fairness and second chances. This section will be updated if an individual is blacklisted due to severe violations of our standards or Roblox's terms of service.</p></div>
+<div class="table"><div>Roblox Username</div><div>Reason</div><div>Date</div><div>Status</div><div class="empty">— No blacklisted individuals —</div></div>
+</div></section>
+
+<section id="join"><div class="wrap">
+<div class="section-no">08 / Get Involved</div><h2>HELP MAKE <span class="gold">GAMES BETTER.</span></h2>
+<p class="lead">Join the R.GMO community to learn more about our mission, game inspections, and opportunities to contribute to safer and fairer Roblox experiences across every game.</p>
+<div class="actions" style="justify-content:flex-start"><a class="btn" href="https://discord.gg/bGqjC7jUa">Join Communication Server ↗</a></div>
+<p style="color:var(--muted);font-size:11px;margin-top:9px">Discord invitation • Opens in a new tab</p>
+<div class="signature"><img src="https://globalmayaorganizationofficial.vercel.app/assets/logo.webp" alt="R.GMO official logo"><div><div class="kicker">Official Signature</div><b>Signed by SUPERMANJON_1</b><small>Also known as SUPERMANJON_ALIVE · Head | Main | Real Founder</small></div></div>
+</div></section>
+</main>
+<footer><strong>R.GMO | ROBLOX GLOBAL MAYA ORGANIZATION</strong><br>◆ OFFICIAL ◆ &nbsp; <a href="https://discord.gg/bGqjC7jUa">Discord Community ↗</a><br>© R.GMO. Community organization. Out of SCP RP — Present at every Roblox game.</footer>
+<script>
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));
+</script>
+</body></html>
